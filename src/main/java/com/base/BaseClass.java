@@ -92,7 +92,7 @@ import org.openqa.selenium.JavascriptExecutor;
 			}
 	    }
 	    
-	    
+	   // browser quit 
 	    //BROWSER QUIT
 	    protected static void browserQuit()
 	    {
