@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="132.826" tests="6" skipped="0" failures="1" errors="0">
+<testcase classname="Open MRS Medical Application Testing" name="Login Page" time="16.996">
+<failure type="org.openqa.selenium.StaleElementReferenceException" message="stale element reference: stale element not found
+  (Session info: chrome=138.0.7204.158)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f53066abd7de9e6cf62364f3ec00f585, getElementText {id=f.A8C9A3265E63E328C35BC8AE683BE54B.d.8BE7B91E6B20720FB60650B7DC79F0C5.e.20}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.168 (3e8d82e86e9..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58819}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58819/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f53066abd7de9e6cf62364f3ec00f585)] -&gt; xpath: //*[@id='content']/child::div[2]/child::div]
+Session ID: f53066abd7de9e6cf62364f3ec00f585">
+<![CDATA[org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=138.0.7204.158)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [f53066abd7de9e6cf62364f3ec00f585, getElementText {id=f.A8C9A3265E63E328C35BC8AE683BE54B.d.8BE7B91E6B20720FB60650B7DC79F0C5.e.20}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 138.0.7204.158, chrome: {chromedriverVersion: 138.0.7204.168 (3e8d82e86e9..., userDataDir: C:\Users\Admin\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58819}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58819/devtoo..., se:cdpVersion: 138.0.7204.158, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (f53066abd7de9e6cf62364f3ec00f585)] -> xpath: //*[@id='content']/child::div[2]/child::div]
+Session ID: f53066abd7de9e6cf62364f3ec00f585
+	at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:502)
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:486)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:196)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:171)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:224)
+	at org.openqa.selenium.remote.RemoteWebElement.getText(RemoteWebElement.java:192)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:51)
+	at jdk.proxy2/jdk.proxy2.$Proxy23.getText(Unknown Source)
+	at com.pageobjectmodel.MRSPage.getValidate(MRSPage.java:264)
+	at com.stepdefinition.MRSstepDeff.validate_that_dashboard_page(MRSstepDeff.java:51)
+	at ✽.validate that dashboard page "Logged in as Super User (admin) at Inpatient Ward."(file:///E:/New_Project/OpenMRSProject/src/test/resources/MRSfile.feature:10)
+]]>
+</failure>
+<system-out><![CDATA[
+Given User launch the Browser...............................................passed
+When User launch the URL....................................................passed
+And User enters username....................................................passed
+And User enter password.....................................................passed
+And User Select any one location............................................passed
+And click on Login button...................................................passed
+Then validate that dashboard page "Logged in as Super User (admin) at Inpatient Ward.".failed
+]]></system-out>
+</testcase>
+<testcase classname="Open MRS Medical Application Testing" name="Registration Page" time="14.362">
+<system-out><![CDATA[
+Given User click on Register................................................passed
+And User enters personal details name.......................................passed
+And User enter familyname...................................................passed
+And click next button.......................................................passed
+When User select gender.....................................................passed
+And click next button.......................................................passed
+When User enter date........................................................passed
+And User enter year.........................................................passed
+And User select month.......................................................passed
+And click next button.......................................................passed
+When User enters address1...................................................passed
+And User enters address2....................................................passed
+And User enter city.........................................................passed
+And User enter state........................................................passed
+And User enter country......................................................passed
+And click next button.......................................................passed
+When User enters phone number...............................................passed
+And click next button.......................................................passed
+When User select the relationship...........................................passed
+And User enter the relative name............................................passed
+And click next button.......................................................passed
+Then Verify the personal details............................................passed
+And click confirm button....................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Open MRS Medical Application Testing" name="Start visit Page" time="28.487">
+<system-out><![CDATA[
+Given User must click on Start Visit........................................passed
+When User must click confirm................................................passed
+And User must click Attachment..............................................passed
+And User should click dropzone..............................................passed
+And User must enter the caption.............................................passed
+And click upload button.....................................................passed
+Then User must validate the successfull message.............................passed
+]]></system-out>
+</testcase>
+<testcase classname="Open MRS Medical Application Testing" name="File Attachment and Adding Capture Vital" time="31.528">
+<system-out><![CDATA[
+Given User Redirected to Person detail Page.................................passed
+Then Verify attachement section has attached................................passed
+Then Verify recent visit entry on current date and attachement Tag..........passed
+And User must click on End Visit action.....................................passed
+And User must again  start visit action.....................................passed
+And User Click on Capture vitals menu.......................................passed
+And User Must enter Height and Weight.......................................passed
+Then Verify Displayed BMI based on given Height and Weight..................passed
+And User must click Save form to Save.......................................passed
+And Click on End Visit......................................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Open MRS Medical Application Testing" name="Merge Visit" time="33.035">
+<system-out><![CDATA[
+Given User must redirected to Patient Detail Page...........................passed
+Then Verify given Height and Weight is displayed correctly..................passed
+Then Verify Recent Visit has one more Entry for current date with Vitals Tag.passed
+And User must click on Merge Visit..........................................passed
+And User must select Vital and Attachment to merge..........................passed
+And User must click Merge Selected Visit....................................passed
+And User must click Return button to Redirected to Patient details..........passed
+Then Verify Recent visit has one entry with merged visits...................passed
+And User must click on Add Past Visit.......................................passed
+Then Verify Future Date is Not Clickable....................................passed
+And User must click cancel..................................................passed
+Then User Redirected to Patient Details.....................................passed
+]]></system-out>
+</testcase>
+<testcase classname="Open MRS Medical Application Testing" name="Delete Patient details" time="7.803">
+<system-out><![CDATA[
+Given User must click Delete button.........................................passed
+When User should Provide Reason to delete the Patient Details...............passed
+And User must click on confirm button.......................................passed
+Then Verify the Toaster Message.............................................passed
+Then Verify the deleted patient should not listed out in the table using search options.passed
+]]></system-out>
+</testcase>
+</testsuite>
